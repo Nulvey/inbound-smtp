@@ -1,0 +1,46 @@
+{
+  "name": "nulvey-inbound-smtp",
+  "version": "1.0.0",
+  "description": "Zero-dependency, zero-disk streaming ESMTP ingress daemon in pure Node.js with strict CRLF smuggling defense, STARTTLS pipelining guards, anti-open-relay verification, and HMAC-SHA256 webhook forwarding.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./server.mjs",
+  "bin": {
+    "nulvey-inbound-smtp": "./server.mjs"
+  },
+  "files": [
+    "server.mjs",
+    "server.test.mjs",
+    "provision.sh",
+    "README.md",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test server.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "smtp",
+    "esmtp",
+    "inbound-email",
+    "starttls",
+    "zero-retention",
+    "smtp-smuggling",
+    "hmac",
+    "nodejs",
+    "nulvey"
+  ],
+  "homepage": "https://nulvey.nexatools.in",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nulvey/inbound-smtp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nulvey/inbound-smtp/issues"
+  }
+}
